@@ -1,0 +1,6 @@
+{
+  "name": "Epoxy Direct",
+  "description": "Professionally installed epoxy flooring, customizable marble-effect finishes, decorative flake systems, diamond-blade concrete grinding, crack filling, and polished concrete for residential and commercial spaces in Houston, Texas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
